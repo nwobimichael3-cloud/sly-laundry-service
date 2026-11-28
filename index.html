@@ -1,1 +1,330 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="SLY LAUNDRY SERVICE - Professional laundry, washing, ironing and pickup services. Fresh Clothes. Fresh Confidence.">
+    <title>SLY LAUNDRY SERVICE | Fresh Clothes. Fresh Confidence.</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <a href="#" class="logo">
+        <span class="logo-icon">S</span>
+        <span>SLY <small>LAUNDRY SERVICE</small></span>
+    </a>
+
+    <nav class="nav" id="nav">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#booking">Book Now</a>
+        <a href="#tracking">Track Order</a>
+    </nav>
+
+    <a href="#booking" class="header-btn">Book a Pickup ↗</a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+</header>
+
+<main>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="eyebrow">✦ YOUR CLOTHES DESERVE THE BEST</span>
+
+        <h1>Fresh Clothes.<br><span>Fresh Confidence.</span></h1>
+
+        <p>
+            Life gets busy. Let us handle the laundry.
+            Experience professional washing, careful ironing
+            and convenient pickup and delivery.
+        </p>
+
+        <div class="hero-actions">
+            <a href="#booking" class="primary-btn">Book a Laundry →</a>
+            <a href="#services" class="secondary-btn">Explore Services</a>
+        </div>
+
+        <div class="hero-trust">
+            <span>✓ Quality Cleaning</span>
+            <span>✓ Careful Handling</span>
+            <span>✓ Convenient Service</span>
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <img
+            src="https://images.unsplash.com/photo-1604335399105-a0c585fd81a1?auto=format&fit=crop&w=1000&q=85"
+            alt="Freshly cleaned laundry"
+        >
+        <div class="floating-card">
+            <span class="floating-icon">✦</span>
+            <div>
+                <strong>Freshness you can feel</strong>
+                <small>Care in every wash.</small>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section services-section" id="services">
+    <div class="section-heading">
+        <span class="eyebrow">WHAT WE OFFER</span>
+        <h2>Laundry care made <span>simple.</span></h2>
+        <p>From everyday washing to special garment care, we've got you covered.</p>
+    </div>
+
+    <div class="service-grid">
+
+        <article class="service-card">
+            <div class="service-icon">🧺</div>
+            <h3>Washing</h3>
+            <p>Professional washing that leaves your clothes clean and fresh.</p>
+        </article>
+
+        <article class="service-card">
+            <div class="service-icon">👔</div>
+            <h3>Ironing</h3>
+            <p>Neat, wrinkle-free clothes ready for your next occasion.</p>
+        </article>
+
+        <article class="service-card">
+            <div class="service-icon">✨</div>
+            <h3>Dry Cleaning</h3>
+            <p>Special care for delicate fabrics and special garments.</p>
+        </article>
+
+        <article class="service-card">
+            <div class="service-icon">🚚</div>
+            <h3>Pickup & Delivery</h3>
+            <p>Convenient collection and delivery right to your doorstep.</p>
+        </article>
+
+    </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="why-section">
+    <div class="why-image">
+        <img
+            src="https://images.unsplash.com/photo-1545173153-8eefd7f5d7e1?auto=format&fit=crop&w=1000&q=85"
+            alt="Organized clean laundry"
+        >
+    </div>
+
+    <div class="why-content">
+        <span class="eyebrow">WHY CHOOSE SLY</span>
+        <h2>We care for your clothes like <span>you do.</span></h2>
+
+        <p>
+            Your favourite clothes deserve proper attention.
+            At SLY LAUNDRY SERVICE, we focus on quality,
+            convenience and dependable garment care.
+        </p>
+
+        <div class="benefit">
+            <span>✓</span>
+            <div>
+                <strong>Quality Care</strong>
+                <p>Attention to every garment.</p>
+            </div>
+        </div>
+
+        <div class="benefit">
+            <span>✓</span>
+            <div>
+                <strong>Easy Booking</strong>
+                <p>Book your laundry in just a few steps.</p>
+            </div>
+        </div>
+
+        <div class="benefit">
+            <span>✓</span>
+            <div>
+                <strong>Convenient Delivery</strong>
+                <p>Spend more time doing what matters.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PRICING -->
+<section class="section pricing-section" id="pricing">
+    <div class="section-heading">
+        <span class="eyebrow">OUR PRICING</span>
+        <h2>Simple and transparent <span>pricing.</span></h2>
+        <p>Choose the service that works best for you.</p>
+    </div>
+
+    <div class="pricing-grid" id="pricingGrid">
+        <div class="price-card">
+            <h3>Washing</h3>
+            <p class="price">₦1,500 <small>/ basket</small></p>
+            <p>Professional washing service.</p>
+            <a href="#booking" class="price-btn" data-service="Washing">Select Service</a>
+        </div>
+
+        <div class="price-card featured">
+            <span class="popular">POPULAR</span>
+            <h3>Wash & Iron</h3>
+            <p class="price">₦2,500 <small>/ basket</small></p>
+            <p>Clean washing and neat ironing.</p>
+            <a href="#booking" class="price-btn" data-service="Wash & Iron">Select Service</a>
+        </div>
+
+        <div class="price-card">
+            <h3>Dry Cleaning</h3>
+            <p class="price">₦3,000 <small>/ item</small></p>
+            <p>Specialized garment cleaning.</p>
+            <a href="#booking" class="price-btn" data-service="Dry Cleaning">Select Service</a>
+        </div>
+    </div>
+
+    <p class="price-note">* Displayed prices are sample test prices and can be changed.</p>
+</section>
+
+<!-- BOOKING -->
+<section class="booking-section" id="booking">
+    <div class="booking-intro">
+        <span class="eyebrow">LET'S GET STARTED</span>
+        <h2>Your laundry,<br><span>our responsibility.</span></h2>
+        <p>Schedule your laundry pickup in a few easy steps.</p>
+
+        <div class="booking-points">
+            <p>✓ Easy online booking</p>
+            <p>✓ Convenient scheduling</p>
+            <p>✓ Order tracking</p>
+        </div>
+    </div>
+
+    <form class="booking-form" id="bookingForm">
+        <h3>Book Your Laundry</h3>
+        <p>Enter your details below.</p>
+
+        <div class="form-row">
+            <div class="form-group">
+                <label for="customerName">Full Name</label>
+                <input type="text" id="customerName" placeholder="Your name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="customerPhone">Phone Number</label>
+                <input type="tel" id="customerPhone" placeholder="08012345678" required>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="customerEmail">Email Address</label>
+            <input type="email" id="customerEmail" placeholder="you@example.com">
+        </div>
+
+        <div class="form-group">
+            <label for="serviceType">Select Service</label>
+            <select id="serviceType" required>
+                <option value="">Choose a service</option>
+                <option value="Washing">Washing</option>
+                <option value="Ironing">Ironing</option>
+                <option value="Wash & Iron">Wash & Iron</option>
+                <option value="Dry Cleaning">Dry Cleaning</option>
+                <option value="Pickup & Delivery">Pickup & Delivery</option>
+            </select>
+        </div>
+
+        <div class="form-row">
+            <div class="form-group">
+                <label for="quantity">Quantity</label>
+                <input type="number" id="quantity" min="1" value="1" required>
+            </div>
+
+            <div class="form-group">
+                <label for="pickupDate">Pickup Date</label>
+                <input type="date" id="pickupDate" required>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="customerAddress">Pickup Address</label>
+            <textarea id="customerAddress" placeholder="Enter your complete address" required></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="orderNotes">Additional Instructions (Optional)</label>
+            <textarea id="orderNotes" placeholder="Any special instructions?"></textarea>
+        </div>
+
+        <div class="test-payment">
+            <strong>🧪 TEST MODE</strong>
+            <p>No real payment will be collected. Your booking is for demonstration purposes.</p>
+        </div>
+
+        <button type="submit" class="submit-btn">Confirm Laundry Booking →</button>
+    </form>
+</section>
+
+<!-- TRACKING -->
+<section class="section tracking-section" id="tracking">
+    <div class="section-heading">
+        <span class="eyebrow">ORDER TRACKING</span>
+        <h2>Where is your <span>laundry?</span></h2>
+        <p>Enter your order ID to check its current status.</p>
+    </div>
+
+    <form class="tracking-form" id="trackingForm">
+        <input type="text" id="trackingId" placeholder="Enter your order ID" required>
+        <button type="submit">Track Order →</button>
+    </form>
+
+    <div id="trackingResult" class="tracking-result"></div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+    <div>
+        <span class="eyebrow">GET IN TOUCH</span>
+        <h2>Let's make laundry <span>easier.</span></h2>
+        <p>Have questions? We'd love to hear from you.</p>
+    </div>
+
+    <a href="https://wa.me/" target="_blank" rel="noopener noreferrer" class="primary-btn">
+        Contact Us on WhatsApp ↗
+    </a>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <a href="#" class="logo footer-logo">
+        <span class="logo-icon">S</span>
+        <span>SLY <small>LAUNDRY SERVICE</small></span>
+    </a>
+
+    <p>Fresh Clothes. Fresh Confidence.</p>
+
+    <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#booking">Booking</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <p class="copyright">© <span id="year"></span> SLY LAUNDRY SERVICE. All rights reserved.</p>
+    <p class="test-label">Prototype Version · Test Mode</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+          </html>
